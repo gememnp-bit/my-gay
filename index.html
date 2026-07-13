@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>My Resume</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+<style>
+
+body{
+
+font-family:Arial,sans-serif;
+
+scroll-behavior:smooth;
+
+background:
+linear-gradient(
+180deg,
+#0077b6,
+#00b4d8,
+#90e0ef,
+#caf0f8
+);
+
+color:#023047;
+
+overflow-x:hidden;
+
+}
+
+
+.navbar{
+
+background:rgba(0,40,80,.8)!important;
+
+backdrop-filter:blur(10px);
+
+}
+
+
+/* Profile */
+
+.profile{
+
+width:180px;
+
+height:180px;
+
+border-radius:50%;
+
+overflow:hidden;
+
+margin:auto;
+
+background:
+
+linear-gradient(
+135deg,
+#00b4d8,
+#0077b6
+);
+
+box-shadow:
+
+0 0 40px rgba(255,255,255,.8);
+
+animation:float 3s infinite;
+
+}
+
+
+.profile img{
+
+width:100%;
+
+height:100%;
+
+object-fit:cover;
+
+}
+
+
+
+@keyframes float{
+
+50%{
+
+transform:translateY(-15px);
+
+}
+
+}
+
+
+
+section{
+
+padding:60px 0;
+
+}
+
+
+
+.card{
+
+border:none;
+
+border-radius:20px;
+
+background:
+
+rgba(255,255,255,.35);
+
+backdrop-filter:blur(12px);
+
+box-shadow:
+
+0 10px 30px rgba(0,70,100,.25);
+
+transition:.4s;
+
+}
+
+
+.card:hover{
+
+transform:
+
+translateY(-10px)
+scale(1.05);
+
+}
+
+
+
+h1{
+
+color:#023047;
+
+text-shadow:2px 2px 5px white;
+
+}
+
+
+h2{
+
+color:#005f73;
+
+font-weight:bold;
+
+}
+
+
+
+.bubble{
+
+position:fixed;
+
+border-radius:50%;
+
+background:
+
+rgba(255,255,255,.25);
+
+animation:bubble 8s infinite;
+
+z-index:-1;
+
+}
+
+
+.b1{
+
+width:120px;
+
+height:120px;
+
+left:10%;
+
+top:20%;
+
+}
+
+
+.b2{
+
+width:200px;
+
+height:200px;
+
+right:5%;
+
+bottom:20%;
+
+}
+
+
+@keyframes bubble{
+
+50%{
+
+transform:translateY(-80px);
+
+}
+
+}
+
+
+
+.wave{
+
+height:100px;
+
+background:#caf0f8;
+
+border-radius:50% 50% 0 0;
+
+}
+
+
+footer{
+
+background:#023047;
+
+}
+
+
+a{
+
+color:#0077b6;
+
+font-weight:bold;
+
+}
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="bubble b1"></div>
+
+<div class="bubble b2"></div>
+
+
+
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+
+<div class="container">
+
+
+<a class="navbar-brand" href="#">
+🌊 My Resume
+</a>
+
+
+<button class="navbar-toggler"
+data-bs-toggle="collapse"
+data-bs-target="#menu">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="#about">About</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#education">Education</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#skills">Skills</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#contact">Contact</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+
+
+<header class="container text-center mt-5">
+
+
+<div class="profile">
+
+<img src="download.jpg" alt="รูปโปรไฟล์">
+
+</div>
+
+
+<h1 class="mt-4">
+ปรเมศวร์ เนินผล
+</h1>
+
+
+<h4>
+สาขาวิชาเทคโนโลยีสารสนเทศ
+</h4>
+
+
+<h5>
+คณะวิศวกรรมศาสตร์และเทคโนโลยี
+</h5>
+
+
+<p>
+
+<a href="https://pim.ac.th" target="_blank">
+สถาบันการจัดการปัญญาภิวัฒน์
+</a>
+
+</p>
+
+
+<p>
+นักศึกษาปีที่ 2 ผู้สนใจด้าน Web Development และเทคโนโลยีดิจิทัล
+</p>
+
+
+</header>
+<!-- About -->
+
+<section id="about" class="container">
+
+<h2 class="text-center mb-4">
+About Me
+</h2>
+
+
+<div class="row">
+
+
+<div class="col-lg-3 col-md-6 mb-3">
+
+<div class="card">
+
+<div class="card-body text-center">
+
+💻 Web Development
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="col-lg-3 col-md-6 mb-3">
+
+<div class="card">
+
+<div class="card-body text-center">
+
+🤝 Teamwork
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="col-lg-3 col-md-6 mb-3">
+
+<div class="card">
+
+<div class="card-body text-center">
+
+📚 Fast Learning
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="col-lg-3 col-md-6 mb-3">
+
+<div class="card">
+
+<div class="card-body text-center">
+
+🎯 Responsibility
+
+</div>
+
+</div>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+<!-- Education -->
+
+<section id="education" class="container">
+
+
+<h2 class="text-center mb-4">
+
+Education
+
+</h2>
+
+
+
+<div class="card">
+
+<div class="card-body">
+
+
+<h4>
+
+สถาบันการจัดการปัญญาภิวัฒน์
+
+</h4>
+
+
+<p>
+
+คณะวิศวกรรมศาสตร์และเทคโนโลยี
+
+</p>
+
+
+<p>
+
+สาขาวิชาเทคโนโลยีสารสนเทศ
+
+</p>
+
+
+</div>
+
+</div>
+
+
+</section>
+
+
+
+
+
+<!-- Skills -->
+
+<section id="skills" class="container">
+
+
+<h2 class="text-center mb-4">
+
+Skills
+
+</h2>
+
+
+
+<div class="row">
+
+
+
+<div class="col-lg-3 col-md-6 mb-3">
+
+<div class="card">
+
+<div class="card-body text-center">
+
+HTML
+
+</div>
+
+</div>
+
+</div>
+
+
+
+
+<div class="col-lg-3 col-md-6 mb-3">
+
+<div class="card">
+
+<div class="card-body text-center">
+
+พื้นฐานการเขียนโปรแกรม
+
+</div>
+
+</div>
+
+</div>
+
+
+
+
+<div class="col-lg-3 col-md-6 mb-3">
+
+<div class="card">
+
+<div class="card-body text-center">
+
+AI Prompt Engineering
+
+</div>
+
+</div>
+
+</div>
+
+
+
+
+<div class="col-lg-3 col-md-6 mb-3">
+
+<div class="card">
+
+<div class="card-body text-center">
+
+UI Design
+
+</div>
+
+</div>
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- Contact -->
+
+
+<section id="contact" class="container">
+
+
+<h2 class="text-center mb-4">
+
+Contact
+
+</h2>
+
+
+
+<div class="card">
+
+<div class="card-body">
+
+
+<p>
+📧 Email : contactreg@pim.ac.th
+</p>
+
+
+<p>
+📱 Phone : 08X-XXX-XXXX
+</p>
+
+
+<p>
+📍 Location : Pathum Thani
+</p>
+
+
+
+</div>
+
+</div>
+
+
+</section>
+
+
+
+
+
+<div class="wave"></div>
+
+
+
+
+<footer class="text-white text-center p-3">
+
+
+🌊 Designed by Parames Neunphon
+
+
+</footer>
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+
+</html>
